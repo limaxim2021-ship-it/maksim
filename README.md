@@ -1,2 +1,0 @@
-# maksim
-about me
